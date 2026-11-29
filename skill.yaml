@@ -1,0 +1,5 @@
+name: "china-shopping-assistant"
+title: "China Shopping Assistant"
+description: "Find, compare and evaluate products across Taobao, JD and Pinduoduo with verified prices, parameters and reviews, and monitor price drops."
+category: "Shopping"
+include_in_prompt: true

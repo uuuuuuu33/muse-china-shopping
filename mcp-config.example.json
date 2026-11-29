@@ -1,0 +1,1 @@
+{"mcpServers":{"haina":{"headers":{"x-api-key":"YOUR_HAINA_API_KEY"},"type":"streamable-http","url":"https://gw-openapi.zhidemai.com/ai-mcp/streamable/mcp"}}}

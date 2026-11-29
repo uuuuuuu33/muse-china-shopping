@@ -1,0 +1,6 @@
+id: "custom.zhidemai-haina"
+title: "Zhidemai Haina"
+description: "Search products, verified good prices, parameters and reviews across Taobao, JD and Pinduoduo through Zhidemai Haina MCP."
+include_in_prompt: true
+require_auth: true
+aliases: ["海纳", "海纳购物助手", "什么值得买海纳", "Haina"]
